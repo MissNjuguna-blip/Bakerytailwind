@@ -1,0 +1,69 @@
+body {
+    background-color: rgb(220, 209, 188);
+}
+/* navbar */
+.nav {
+    background-color: rgb(220, 209, 188) !important;
+
+}
+.cake-icon {
+    color: rgb(61, 31, 31);
+}
+.nav-header {
+    color: rgb(61,31,31);
+    font-family: cursive;
+}
+.humburger {
+    background-color: rgb(61, 31, 31);;
+}
+.nav-list {
+    color: rgb(77, 5, 5);
+    background-color: beige;
+}
+.order-button {
+    background-color: rgb(61, 31, 31) !important;
+}
+.logo-icon {
+    width: 80px;
+    height: 80px;
+    background: none !important;
+    background-image: none;
+    border-radius: 50px;
+    opacity: 100%;
+    mix-blend-mode: multiply;
+
+}
+
+.hero-para {
+    text-wrap: balance !important;
+}
+
+.gallery-btn {
+    background-color: rgb(61, 31, 31);
+}
+
+.gallery-img {
+    object-fit: cover;
+}
+.gallery-title {
+    font-family: cursive;
+    font-style: italic;
+
+}
+.gallery-text {
+    font-family: 'Times New Roman', Times, serif;
+}
+.gallery-header {
+    font-family: 'Times New Roman', Times, serif;
+}
+.cat-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 50px;
+}
+
+.category-heading {
+    color: rgb(61, 31, 31);
+    text-align: center !important;
+}

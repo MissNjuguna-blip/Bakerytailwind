@@ -1,0 +1,124 @@
+body {
+    background-color: rgb(220, 209, 188);
+}
+/* navbar */
+.nav {
+    background-color: rgb(220, 209, 188);
+
+}
+.cake-icon {
+    color: rgb(61, 31, 31);
+}
+.nav-header {
+    color: rgb(61,31,31);
+    font-family: cursive;
+}
+.humburger {
+    background-color: rgb(61, 31, 31);;
+}
+.nav-list {
+    color: rgb(77, 5, 5);
+    background-color: beige;
+}
+.order-button {
+    background-color: rgb(61, 31, 31) !important;
+}
+.logo-icon {
+    width: 80px;
+    height: 80px;
+    background: none !important;
+    background-image: none;
+    border-radius: 50px;
+    opacity: 100%;
+    mix-blend-mode: multiply;
+
+}
+
+.hero-para {
+    text-wrap: balance !important;
+}
+
+/* hero section */
+.hero-header {
+    color: rgb(79, 5, 5);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.header-btn {
+    background-color:  rgb(79, 5, 5);
+}
+.hero-btn {
+    color: rgb(79, 5, 5);
+    /* border-color: rgb(79, 5, 5);
+    border: 2px !important; */
+}
+
+/* about us */
+.about-heading {
+    color: rgb(139, 43, 43);
+}
+
+.learn-btn {
+    background-color: rgb(61, 31, 31);
+}
+
+.about-img {
+    background: none !important;
+    background-image: none;
+    border-radius: 50px;
+    opacity: 100%;
+    mix-blend-mode: multiply;
+
+}
+.about-text {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.knead-img {
+    width: 500px;
+    height: 200px;
+}
+
+/* Features */
+.heading-feature {
+    color: rgb(61, 31, 31);
+}
+.header-feature {
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(61, 31, 31);
+}
+.price-text {
+    color: rgb(115, 55, 55);
+}
+.feature-img {
+    height: 150px;
+    /* width: 150px; */
+}
+
+/* Customers */
+.heading-customers {
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(61, 31, 31);
+}
+.customers {
+    background-color: rgb(235, 223, 201);
+}
+.stars{
+    background-color: rgb(232, 212, 176);
+}
+
+/* Footer */
+.footer {
+    background-color: rgb(61,31,31);
+}
+.footer-span {
+    font-family: sans-serif;
+    font-style: italic;
+    font-weight: 80;
+}
+.footer-icon {
+    color: rgb(61,31,31);
+}
+.btn-footer {
+    background-color: rgb(95, 46, 46);
+}
